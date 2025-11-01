@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "Glimpse",
+  "short_name": "Glimpse",
+  "description": "Translate and re-typeset text embedded in images directly on any webpage using Chrome\u2019s built-in AI capabilities.",
+  "version": "0.1.0",
+  "minimum_chrome_version": "138",
+  "action": {
+    "default_title": "Glimpse - Click to open sidebar"
+  },
+  "background": {
+    "service_worker": "src/background/index.js",
+    "type": "module"
+  },
+  "permissions": [
+    "activeTab",
+    "contextMenus",
+    "offscreen",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "src/content/main.js"
+      ],
+      "css": [
+        "src/content/overlay.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "src/ui/options.html",
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "src/offscreen/index.html",
+        "assets/*",
+        "src/content/overlay.css",
+        "src/lib/messages.js",
+        "src/lib/languages.js",
+        "src/lib/ai/insights.js",
+        "src/lib/ai/content-extractor.js",
+        "src/lib/ai/smart-analyzer.js"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  }
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Glimpse Preferences</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main class="options">
+      <header class="options__header">
+        <h1>Glimpse Preferences</h1>
+        <p>Configure translation behaviour, quality modes, and typography for image overlays.</p>
+      </header>
+      <form id="preferences-form" class="options__form">
+        <section class="options__section">
+          <h2>Translation defaults</h2>
+          <div class="field">
+            <label for="targetLanguage">Target language</label>
+            <select id="targetLanguage" name="targetLanguage" required></select>
+          </div>
+          <div class="field">
+            <label for="defaultStyle">Default translation style</label>
+            <select id="defaultStyle" name="defaultStyle">
+              <option value="localized">Localized (adapt idioms &amp; tone)</option>
+              <option value="literal">Literal (direct translation)</option>
+            </select>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" name="autoProofread" id="autoProofread" />
+            <span>Proofread translations for grammar and punctuation</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" name="autoSummarize" id="autoSummarize" />
+            <span>Summarize translated infographics</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" name="hybridMode" id="hybridMode" />
+            <span>Allow hybrid cloud fallback for complex handwriting</span>
+          </label>
+        </section>
+
+        <section class="options__section">
+          <h2>Typography</h2>
+          <div class="field">
+            <label for="fontFamily">Primary font family</label>
+            <select id="fontFamily" name="fontFamily">
+              <option value="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">Inter (Default)</option>
+              <option value="Arial, Helvetica, sans-serif">Arial</option>
+              <option value="'Helvetica Neue', Helvetica, Arial, sans-serif">Helvetica Neue</option>
+              <option value="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Segoe UI</option>
+              <option value="Roboto, 'Noto Sans', sans-serif">Roboto</option>
+              <option value="'Open Sans', sans-serif">Open Sans</option>
+              <option value="'Noto Sans', 'Noto Sans CJK', sans-serif">Noto Sans (Multi-language)</option>
+              <option value="'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif">Japanese (Noto Sans JP)</option>
+              <option value="'Noto Sans KR', 'Malgun Gothic', sans-serif">Korean (Noto Sans KR)</option>
+              <option value="'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">Chinese Simplified</option>
+              <option value="'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">Chinese Traditional</option>
+              <option value="system-ui, -apple-system, sans-serif">System Default</option>
+              <option value="Georgia, 'Times New Roman', Times, serif">Georgia (Serif)</option>
+              <option value="'Times New Roman', Times, serif">Times New Roman</option>
+              <option value="'Courier New', Courier, monospace">Courier New (Monospace)</option>
+            </select>
+            <small>Choose a font family. Fonts with language-specific support are recommended for better translation results.</small>
+          </div>
+          <div class="field-grid">
+            <div>
+              <label for="minFontSize">Minimum font size (px)</label>
+              <input type="number" id="minFontSize" name="minFontSize" min="6" max="48" />
+            </div>
+            <div>
+              <label for="maxFontSize">Maximum font size (px)</label>
+              <input type="number" id="maxFontSize" name="maxFontSize" min="12" max="72" />
+            </div>
+            <div>
+              <label for="lineHeight">Line height</label>
+              <input type="number" id="lineHeight" name="lineHeight" min="1" max="2" step="0.05" />
+            </div>
+          </div>
+        </section>
+
+        <footer class="options__footer">
+          <button type="button" id="resetButton" class="secondary">Reset to defaults</button>
+          <div class="spacer"></div>
+          <span class="status" data-status></span>
+          <button type="submit" class="primary">Save preferences</button>
+        </footer>
+      </form>
+    </main>
+    <script type="module" src="./options.js"></script>
+  </body>
+</html>

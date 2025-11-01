@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>秋の和文化祭ポスター</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic Pro", "Noto Sans JP", "Yu Gothic", sans-serif;
+      background: linear-gradient(135deg, #f8f1e4, #f3d7b6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .poster {
+      width: 720px;
+      max-width: 90vw;
+      background: rgba(255, 255, 255, 0.92);
+      border: 4px solid #c84f2f;
+      box-shadow: 0 20px 60px rgba(53, 20, 0, 0.25);
+      padding: 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .poster::before,
+    .poster::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      border: 12px solid rgba(200, 79, 47, 0.25);
+      border-radius: 50%;
+      z-index: 0;
+    }
+    .poster::before {
+      top: -70px;
+      left: -70px;
+    }
+    .poster::after {
+      bottom: -70px;
+      right: -70px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 56px;
+      letter-spacing: 0.12em;
+      color: #c84f2f;
+      z-index: 1;
+      position: relative;
+    }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 32px;
+      letter-spacing: 0.08em;
+      color: #8e3f25;
+      position: relative;
+      z-index: 1;
+    }
+    p,
+    li {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #3e3025;
+      position: relative;
+      z-index: 1;
+    }
+    p.lead {
+      font-size: 22px;
+      margin-bottom: 18px;
+      letter-spacing: 0.06em;
+    }
+    .info-block {
+      margin-top: 24px;
+      padding: 18px;
+      border: 2px dashed rgba(200, 79, 47, 0.4);
+      background: rgba(255, 248, 243, 0.8);
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+    }
+    ul li {
+      margin: 6px 0;
+    }
+    .poster img {
+      width: 100%;
+      border: 3px solid rgba(200, 79, 47, 0.5);
+      margin: 18px 0;
+      box-shadow: 0 12px 24px rgba(53, 20, 0, 0.15);
+    }
+    footer {
+      margin-top: 28px;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      color: #5a4535;
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <h1>秋の和文化祭</h1>
+    <p class="lead">心を揺さぶる音色と香り、季節の彩りを五感で味わう一日。</p>
+    <img src="assets/japaneese_poster.png" alt="秋の和文化祭ポスター">
+    <div class="info-block">
+      <p>令和六年十月二十五日（土）午前十時から午後八時まで</p>
+      <p>会場：神楽坂文化ホール 全館</p>
+      <p>入場無料・予約不要（先着記念品あり）</p>
+    </div>
+    <h2>催し物</h2>
+    <ul>
+      <li>和太鼓と雅楽による開幕演奏</li>
+      <li>茶道と香道の体験席</li>
+      <li>古典舞踊と能の舞台鑑賞</li>
+      <li>和紙灯りと藍染の展示販売</li>
+      <li>旬の味覚を集めた屋台村</li>
+    </ul>
+    <h2>特別企画</h2>
+    <p>日本各地の祭礼や伝統芸能を紹介するシンポジウム、若手作家による工芸ワークショップ、伝統と現代をつなぐクロストークなど、多彩なプログラムをご用意しております。</p>
+    <footer>主催：日本文化継承協議会／後援：港区観光連盟・東京新聞社</footer>
+  </div>
+</body>
+</html>

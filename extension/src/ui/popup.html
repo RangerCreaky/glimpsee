@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Glimpse Quick Settings</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <h1>Glimpse</h1>
+        <p>Quickly adjust translation targets.</p>
+      </header>
+      <section class="field">
+        <label for="popupLanguage">Target language</label>
+        <select id="popupLanguage"></select>
+      </section>
+      <section class="mode-toggle">
+        <button type="button" data-mode="localized" class="active">Localized</button>
+        <button type="button" data-mode="literal">Literal</button>
+      </section>
+      <footer>
+        <button type="button" id="openOptions">Open full preferences</button>
+      </footer>
+    </main>
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>
